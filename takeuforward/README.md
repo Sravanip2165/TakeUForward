@@ -2,6 +2,8 @@
 
 A polished, interactive wall-calendar component built with React, inspired by the physical wall-calendar aesthetic.
 
+**Live Demo Link (https://takeuforward-calender-chi.vercel.app/)
+
 **🔗 Repository:** [github.com/Sravanip2165/TakeUForward](https://github.com/Sravanip2165/TakeUForward)
 
 ---
